@@ -1,4 +1,5 @@
 # demo
 this is my first Git repo 
 <br>
-Author - shalin
+Author - shalin nagar
+
